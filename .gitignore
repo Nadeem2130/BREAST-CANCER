@@ -1,0 +1,22 @@
+
+# Python virtual environments
+.venv/
+venv/
+**/.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Environment variables and API keys
+.env
+.env.*
+
+# IDE files
+.vscode/
+
+# System files
+.DS_Store
